@@ -1,8 +1,8 @@
 #include<stdio.h>
 int main(){
-    int a = 10;
-    int b = 20;
-   int sum = a+b;
-    printf("%d",sum);
+    int a = 20;
+    int b = 10;
+   int sub = a-b;
+    printf("%d",sub);
     return 0;
 }
